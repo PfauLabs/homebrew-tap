@@ -1,9 +1,9 @@
 class Chugun < Formula
   desc "One Rust build for all your git worktrees"
   homepage "https://github.com/PfauLabs/chugun"
-  url "https://github.com/PfauLabs/chugun/releases/download/v0.2.0/chugun-0.2.0-aarch64-apple-darwin.tar.gz"
-  version "0.2.0"
-  sha256 "afa06dc284cc72f8e968805726b58c84ef4d05682e627dab1d9abb7dfdd22cbd"
+  url "https://github.com/PfauLabs/chugun/releases/download/v0.2.1/chugun-0.2.1-aarch64-apple-darwin.tar.gz"
+  version "0.2.1"
+  sha256 "042612584a67f2b8c8554962f08fb400d9c41de83a5b6d9ece68893e8fb175ba"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
