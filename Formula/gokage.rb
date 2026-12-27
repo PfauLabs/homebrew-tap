@@ -1,28 +1,28 @@
 class Gokage < Formula
   desc "Whole-module Go linter against AI slop"
   homepage "https://github.com/PfauLabs/gokage"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/PfauLabs/gokage/releases/download/v0.3.0/gokage-0.3.0-darwin-arm64.tar.gz"
-      sha256 "91fd077a9a3eb1a3be55ee6808d357fd5a61c91a7559d0dac9fd5c10a3194e58"
+      url "https://github.com/PfauLabs/gokage/releases/download/v0.4.0/gokage-0.4.0-darwin-arm64.tar.gz"
+      sha256 "294f4fcada4a0cc6c92000008f2a7c6f103f429e8de7cf147f0a842efa09945d"
     end
     on_intel do
-      url "https://github.com/PfauLabs/gokage/releases/download/v0.3.0/gokage-0.3.0-darwin-amd64.tar.gz"
-      sha256 "6c6c4eb29cc8cbe1bb4d95c69dd5286261f74af1f18bfbaa4de6d784aa180dd1"
+      url "https://github.com/PfauLabs/gokage/releases/download/v0.4.0/gokage-0.4.0-darwin-amd64.tar.gz"
+      sha256 "901ac868f0987b1fedd2bb273bf6f6f6fa4aaa33e0e3cbc5ff8875da9932c045"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PfauLabs/gokage/releases/download/v0.3.0/gokage-0.3.0-linux-arm64.tar.gz"
-      sha256 "182b4e7688d1eac61cf38bb1a7eb5519588cf9e67ba170e973e955723f38cbe9"
+      url "https://github.com/PfauLabs/gokage/releases/download/v0.4.0/gokage-0.4.0-linux-arm64.tar.gz"
+      sha256 "5c37c7ff77bd9a505edbe7b05596cc03be528b3ef51dfb6d6744ccbe81c810a9"
     end
     on_intel do
-      url "https://github.com/PfauLabs/gokage/releases/download/v0.3.0/gokage-0.3.0-linux-amd64.tar.gz"
-      sha256 "d3314e21655897d9e193a79e776c3d11a6bd30f797445eb63cacad4c6c392da3"
+      url "https://github.com/PfauLabs/gokage/releases/download/v0.4.0/gokage-0.4.0-linux-amd64.tar.gz"
+      sha256 "e46a22be999bb17713cb16d40b8b530bb9c4150967d335539ab14ef6afb8556b"
     end
   end
 
