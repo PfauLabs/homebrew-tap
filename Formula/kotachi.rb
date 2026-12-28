@@ -1,8 +1,8 @@
 class Kotachi < Formula
   desc "Whole-program linter for Kotlin that finds structural slop"
   homepage "https://github.com/PfauLabs/kotachi"
-  url "https://github.com/PfauLabs/kotachi/releases/download/v0.13.3/kotachi-0.13.3.tar.gz"
-  sha256 "6b70fdeb122834ac912262f002edfaf095484307b2ddcd33334deab4880acf28"
+  url "https://github.com/PfauLabs/kotachi/releases/download/v0.14.0/kotachi-0.14.0.tar.gz"
+  sha256 "ebbbdd78bda2fc30f4ff76251751623c7ec93738141c35518f746499e6163643"
   license "MIT"
 
   depends_on "openjdk"
