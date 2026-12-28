@@ -1,25 +1,25 @@
 class Chugun < Formula
   desc "One Rust build for all your git worktrees"
   homepage "https://github.com/PfauLabs/chugun"
-  version "0.4.6"
+  version "0.4.7"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.6/chugun-0.4.6-aarch64-apple-darwin.tar.gz"
-      sha256 "776223ddd8f33694795484763865b470a21434d29f57f39a1106221e8e4903a1"
+      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.7/chugun-0.4.7-aarch64-apple-darwin.tar.gz"
+      sha256 "2b8fe3815da8f6b03d4cd125dce105d0d58a999a5441f46d6ad767d4f3f860a6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.6/chugun-0.4.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2ed99a999f099f19df8f7d538112e9f90a1c355e358add6b4e2c8c389442bc1a"
+      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.7/chugun-0.4.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77da6d6fe9c7ca6ba99c1577ee5ab11d311ded9b57956118324ead7f66d52af7"
     end
     on_arm do
-      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.6/chugun-0.4.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e1037cdad6565ab173bd1c12e62e0d8966eb6ab67f33d0b97e99a1882675c58f"
+      url "https://github.com/PfauLabs/chugun/releases/download/v0.4.7/chugun-0.4.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "400f8a4b9cf0f7de219775b6761f074c3a7989b7938d8257639cebe86950f1de"
     end
   end
 
